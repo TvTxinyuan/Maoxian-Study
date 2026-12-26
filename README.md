@@ -4,39 +4,40 @@
 
 **[下载客户端](https://xz.tvtxinyuan.xyz/)**　·　[GitHub 版本发布](https://github.com/TvTxinyuan/Maoxian-Study/releases/latest)　·　[进入网页版](https://tvtxinyuan.xyz/)　·　[反馈问题](https://github.com/TvTxinyuan/Maoxian-Study/issues)
 
-![毛线学习小屋的 Windows 首页](images/windows-home.png)
+![毛线学习小屋离线版首页](images/windows-home.png)
 
 ## 选择设备
 
-| 设备 | 下载 v3.0.0 | 使用方式 |
+| 设备 | 下载 v4.0.0 | 使用方式 |
 | --- | --- | --- |
-| Windows 10 / 11，x64 | [下载 EXE](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v3.0.0/Maoxian-Study-3.0.0-x64.exe) | 保存到常用文件夹，双击打开。需要 .NET Framework 4.8。 |
-| Android 9 及以上 | [下载 APK](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v3.0.0/Maoxian-Study-3.0.0-android.apk) | 在系统的下载列表中打开，按安装器提示完成安装。 |
+| Windows 10 / 11，x64 | [下载 EXE](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.0/Maoxian-Study-4.0.0-x64.exe) | 保存到常用文件夹，双击打开。需要 .NET Framework 4.8 和 Microsoft Edge WebView2 运行时。 |
+| Android 9 及以上 | [下载 APK](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.0/Maoxian-Study-4.0.0-android.apk) | 建议更新系统 WebView。在下载列表中打开，按安装器提示完成安装。 |
 
-请从本仓库或下载站获取程序，并对照 [SHA-256 清单](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v3.0.0/SHA256SUMS.txt) 核验。Windows 便携版暂未做代码签名，无需关闭系统防护。安卓安装包使用独立签名，包名为 com.tvtxinyuan.maoxian。请保留原应用再覆盖更新，卸载会清除本机记录。
+请从本仓库或下载站获取程序，并对照 [SHA-256 清单](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.0/SHA256SUMS.txt) 核验。Windows 便携版暂未做代码签名，无需关闭系统防护。安卓安装包使用独立签名，包名为 com.tvtxinyuan.maoxian。请保留原应用再覆盖更新，卸载会清除本机记录。
 
-Windows 使用 WPF，安卓使用原生 Android 界面。两个版本均可直接进入本机学习模式。
+## 离线学习
 
-## 第一次使用
+4.0 把与网站同一套界面和学习资料装进了客户端。Windows 在本地 WebView2 中显示，安卓使用系统 WebView。首次打开无需登录或联网。网站维护或下载站不可用时，仍可用已安装的版本继续学习。
 
-1. 打开刷题练习，选一个分类。提交后查看解析，答错的题可以回到错题本重练。
-2. 翻一张单词卡，读例句后回想意思。再试试中英文跟打或读一节课。
-3. 设置一轮专注计时，选取设备上的音乐。在学习记录中查看进度和打卡情况。
-4. 用学习获得的本机鲸元券给大肥鱼投喂 token 果、大白饭或糖葫芦。Windows 版可以打开独立桌宠，安卓版可以在小屋内拖动悬浮伙伴。
+- 首页可以调整今天的计划，做题后能查看解析、错题本和打卡记录。
+- 8 本词书收录 13,027 条词目。共 2,492 道单选练习，其中 2,050 道是根据词书自动生成的词义题，未逐题人工审校。另有 5 门短课、22 个章节和打字练习。
+- 打开专注自习室，选择时长和目标。音乐馆可导入设备上的音频，程序不附带歌曲。
+- 用学习获得的本机鲸元券给大肥鱼换 token 果、大白饭或糖葫芦。点开互动面板可看九个动作，Windows 还支持独立桌宠。
 
 | 单选题练习 | 大肥鱼陪学 |
 | --- | --- |
-| ![答题页面](images/windows-quiz.png) | ![互动和投喂页面](images/windows-pet.png) |
+| ![答题页面](images/windows-quiz.png) | ![互动面板](images/windows-pet.png) |
 
-## 本机学习和网站账号
+## 从旧版升级前
 
-- 本机内容含 60 道带解析的单选题、155 个带例句的英语单词、15 节短课和 12 段打字练习。联网可读取网站的文字单选题、词书和公开课程正文。图题、附件和受限内容请按网站提示查看。
-- 游客与登录账号的本机记录分开保存。本机进度、打卡、错题和奖励不会整体跨设备合并。本机鲸元券仅在本机使用。
-- 支持网站邮箱和密码登录。仅支持统一登录的账号可能需要使用网页版。登录后，站点题目和词条的作答会向网站提交。站点计时、养成和鲸元券余额以服务器结果为准。网络异常时请先刷新余额，避免重复操作。
-- AI 问答需要登录。主动发送的内容会提交到学习小屋服务，成功回复消耗 1 张网站鲸元券。请勿发送隐私信息。应用不在本机存档中保存登录密码或会话令牌。
-- 音乐使用你在设备上自行选择的音频。软件不附带歌曲。安卓版本在应用退到后台时暂停音乐，本机计时回到应用后再结算。
+- 3.0 用户需手动安装 4.0。两个版本的记录分开保存，新版不自动导入旧版进度。安卓覆盖安装会替换旧程序。仍需查看旧记录时，请暂缓覆盖。
+- 本机进度、投喂和鲸元券不会与网站或其他设备合并。当前版本不提供网站登录、云同步、实时 AI 或多人房间。问答可查本机题库，大肥鱼使用预设陪伴回复。离线内容只涵盖部分网站题库和课程。
 
-## 更新与反馈
+## 如何更新
+
+程序启动后会在后台向下载站检查签名资源包。发现新版会自动下载完整包，约 70 MB，建议使用 Wi-Fi。校验通过后，下次重新启动应用时载入。下载失败不影响继续使用本地版本。Windows 另有“检查更新”按钮。系统安装包升级仍需从发布页下载。
+
+## 反馈与署名
 
 参阅 [更新记录](CHANGELOG.md) 和 [素材署名](CREDITS.md)。提交问题时请注明平台、系统版本、操作步骤和实际现象，并遮盖个人信息。
 
