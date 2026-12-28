@@ -1,4 +1,9 @@
-# 毛线学习小屋
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/yikeguo-dark.png">
+    <img src="images/yikeguo.png" width="280" alt="毛线学习小屋">
+  </picture>
+</h1>
 
 在 Windows 和安卓上刷题、背单词、练打字、读课程。打开专注自习室，给这一轮学习定一个小目标，让大肥鱼陪你一起完成。
 
@@ -8,12 +13,12 @@
 
 ## 选择设备
 
-| 设备 | 下载 v4.0.0 | 使用方式 |
+| 设备 | 下载 v4.0.1 | 使用方式 |
 | --- | --- | --- |
-| Windows 10 / 11，x64 | [下载 EXE](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.0/Maoxian-Study-4.0.0-x64.exe) | 保存到常用文件夹，双击打开。需要 .NET Framework 4.8 和 Microsoft Edge WebView2 运行时。 |
-| Android 9 及以上 | [下载 APK](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.0/Maoxian-Study-4.0.0-android.apk) | 建议更新系统 WebView。在下载列表中打开，按安装器提示完成安装。 |
+| Windows 10 / 11，x64 | [下载 EXE](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.1/Maoxian-Study-4.0.1-x64.exe) | 保存到常用文件夹，双击打开。需要 .NET Framework 4.8 和 Microsoft Edge WebView2 运行时。 |
+| Android 9 及以上 | [下载 APK](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.1/Maoxian-Study-4.0.1-android.apk) | 建议更新系统 WebView。在下载列表中打开，按安装器提示完成安装。 |
 
-请从本仓库或下载站获取程序，并对照 [SHA-256 清单](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.0/SHA256SUMS.txt) 核验。Windows 便携版暂未做代码签名，无需关闭系统防护。安卓安装包使用独立签名，包名为 com.tvtxinyuan.maoxian。请保留原应用再覆盖更新，卸载会清除本机记录。
+请从本仓库或下载站获取程序，并对照 [SHA-256 清单](https://github.com/TvTxinyuan/Maoxian-Study/releases/download/v4.0.1/SHA256SUMS.txt) 核验。Windows 便携版暂未做代码签名，无需关闭系统防护。安卓安装包使用独立签名，包名为 com.tvtxinyuan.maoxian。请保留原应用再覆盖更新，卸载会清除本机记录。
 
 ## 离线学习
 
@@ -30,6 +35,7 @@
 
 ## 从旧版升级前
 
+- 4.0.0 用户如需更换系统桌面图标，请下载新版程序。Windows 请先退出旧版，并让快捷方式指向新 EXE。安卓请直接覆盖安装 APK，保留应用数据。
 - 3.0 用户需手动安装 4.0。两个版本的记录分开保存，新版不自动导入旧版进度。安卓覆盖安装会替换旧程序。仍需查看旧记录时，请暂缓覆盖。
 - 本机进度、投喂和鲸元券不会与网站或其他设备合并。当前版本不提供网站登录、云同步、实时 AI 或多人房间。问答可查本机题库，大肥鱼使用预设陪伴回复。离线内容只涵盖部分网站题库和课程。
 
